@@ -1,15 +1,16 @@
 // ====== PERSONALIZA AQUÍ ======
 const START = new Date('2026-10-01T00:00:00'); // fecha en que empezaron (AAAA-MM-DDTHH:MM:SS)
 const FIRMA = 'Tu amor'; // pon tu nombre aquí
+const YT_ID = 'qQkJe0zzf9w'; // ID del video de YouTube con la música
 const CARTA = `Mi vida, Meily:
 
-Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír. Con tan solo una foto tuya que recibi la primera vez me lleno de alegria, sentia que progresaba contigo, y yo la guardé como si fuera un tesoro sin saber todavía todo lo que significaría. Recuerdo cuando nuestras conversaciones eran cortas, cuando todavía no éramos nada y yo esperaba tus respuestas con una ilusión que no sabía explicar luego de que me dejaras en visto por un largo tiempo. Poco a poco esas palabras fueron alargándose, empezaron a fluir, y sin darme cuenta me volví alguien que revisa el celular esperando recibir tu respuesta. Hoy no me imagino un día sin escribirte, sin escucharte, sin pensar en ti al despertar y al dormir. Te volviste mi persona favorita, mi hogar, mi calma, y la razón por la que mis días ahora tienen color. Antes todo me parecía monótono, igual, repetido; contigo hasta lo más simple se siente nuevo, especial, como si el mundo hubiera decidido ser un poco más amable conmigo desde que llegaste.
+Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír. Con tan solo una foto tuya que recibí la primera vez me llenó de alegría, sentía que progresaba contigo, y yo la guardé como si fuera un tesoro sin saber todavía todo lo que significaría. Recuerdo cuando nuestras conversaciones eran cortas, cuando todavía no éramos nada y yo esperaba tus respuestas con una ilusión que no sabía explicar luego de que me dejaras en visto por un largo tiempo. Poco a poco esas palabras fueron alargándose, empezaron a fluir, y sin darme cuenta me volví alguien que revisa el celular esperando recibir tu respuesta. Hoy no me imagino un día sin escribirte, sin escucharte, sin pensar en ti al despertar y al dormir. Te volviste mi persona favorita, mi hogar, mi calma, y la razón por la que mis días ahora tienen color. Antes todo me parecía monótono, igual, repetido; contigo hasta lo más simple se siente nuevo, especial, como si el mundo hubiera decidido ser un poco más amable conmigo desde que llegaste.
 
 Eres hermosa por fuera, y no tengo ni un solo día en el que no te lo piense, pero lo que más me enamora es cómo eres por dentro: tu ternura, tu risa que me desarma, tu inteligencia y cuando te enfocas en realizar tus cosas, la forma en que me miras o cuando te pido que lo hagas y no puedes mirarme fijamente xd, tu paciencia y tu manera de amarme sin pedir nada a cambio. Contigo aprendí que el amor no tiene que ser ruidoso para ser inmenso. A veces el amor es una cita sencilla, un mensaje a media tarde, una llamada que se alarga porque ninguno quiere colgar, una mano que busca la otra sin decir nada. Cada cita, cada mensaje y cada llamada me hace sentir una paz que nunca había sentido, una tranquilidad profunda que me hace pensar que por fin estoy en el lugar correcto, con la persona correcta. Todo eso es gracias a ti, a tu forma de ser, a la confianza que me diste para contarte cosas que no le cuento a nadie, y a la seguridad de saber que, pase lo que pase, contigo puedo ser yo mismo sin miedo.
 
 Gracias por todos los momentos que ya guardo en mi corazón como si fueran joyas. Gracias por nuestro primer beso, que me hizo entender que contigo todo era distinto, que el amor, la paz y la confianza podían llegar tan de pronto y quedarse tan firmes. Gracias por nuestro primer mes, ese día en que te hice un juramento que pienso cumplir cada día de mi vida. Gracias por el día en que le pusimos Ámbar a tu primer peluche regalado, un detalle pequeño que hoy forma parte de nuestra historia para siempre. Y gracias, sobre todo, por la paciencia que me tuviste en aquella cita en la que no supe expresarme bien. En lugar de alejarte, me escuchaste, me entendiste y juntos lo afrontamos, y ese día comprendí que tenía a mi lado a alguien que de verdad quiere luchar por esto, a alguien que es diferente a todo. Todo lo que has hecho por mí, grande o pequeño, lo he visto, lo he sentido y lo valoro más de lo que las palabras pueden decir.
 
-Por eso quiero decirte, otra vez y todas las veces que haga falta, que nunca dejaré de amarte y estaré a tu lado pase lo que pase. En los días buenos, para celebrar contigo hasta lo más pequeño, y en los días difíciles, para sostenerte, escucharte y recordarte lo valiosa que eres. Prometo cuidarte, respetarte, hacerte reír con mis ocurrencias o tonterias que diga de la nada xd y hacerte sentir segura en mi compañía. Prometo seguir esforzándome por ser mejor, por aprender de mis errores y por darte lo mejor de mí, porque nada será más importante que amarte y hacerte feliz. Gracias por elegirme, mi amor, por abrirme tu corazón, por tomar mi mano y por regalarme tu tiempo, tu cariño y tu confianza. Quiero seguir sumando meses a tu lado, que se vuelvan años, que perdamos la cuenta y que solo nos queden ganas de seguir caminando juntos, de la mano, por el resto de nuestras vidas.
+Por eso quiero decirte, otra vez y todas las veces que haga falta, que nunca dejaré de amarte y estaré a tu lado pase lo que pase. En los días buenos, para celebrar contigo hasta lo más pequeño, y en los días difíciles, para sostenerte, escucharte y recordarte lo valiosa que eres. Prometo cuidarte, respetarte, hacerte reír con mis ocurrencias o tonterías que diga de la nada xd y hacerte sentir segura en mi compañía. Prometo seguir esforzándome por ser mejor, por aprender de mis errores y por darte lo mejor de mí, porque nada será más importante que amarte y hacerte feliz. Gracias por elegirme, mi amor, por abrirme tu corazón, por tomar mi mano y por regalarme tu tiempo, tu cariño y tu confianza. Quiero seguir sumando meses a tu lado, que se vuelvan años, que perdamos la cuenta y que solo nos queden ganas de seguir caminando juntos, de la mano, por el resto de nuestras vidas.
 
 Con todo mi amor y mi corazón entero,
 ${FIRMA} 💗`;
@@ -20,6 +21,20 @@ const cv = $('garden'), ctx = cv.getContext('2d');
 const COLORS = ['#ff6f9c','#ffb3c7','#ff8fab','#ffd166','#f48fb1','#ce93d8','#fff'];
 let flowers = [], petals = [];
 
+// ===== Música desde YouTube =====
+let ytPlayer, ytReady = false, ytWant = false;
+window.onYouTubeIframeAPIReady = () => {
+  ytPlayer = new YT.Player('yt', {
+    videoId: YT_ID, width: 200, height: 113,
+    playerVars: { loop: 1, playlist: YT_ID, playsinline: 1 },
+    events: { onReady: () => { ytReady = true; if(ytWant) ytPlayer.playVideo(); } }
+  });
+};
+const ytTag = document.createElement('script');
+ytTag.src = 'https://www.youtube.com/iframe_api';
+document.head.appendChild(ytTag);
+
+// ===== Jardín de fondo =====
 function resize(){ cv.width = innerWidth; cv.height = innerHeight; }
 addEventListener('resize', resize); resize();
 
@@ -55,8 +70,9 @@ function loop(){
   requestAnimationFrame(loop);
 }
 loop();
-addEventListener('click', e => { if(e.target.tagName !== 'BUTTON') for(let i = 0; i < 2; i++) plant(e.clientX + i*30, e.clientY); });
+addEventListener('click', e => { if(e.target.tagName !== 'BUTTON' && e.target.tagName !== 'IFRAME') for(let i = 0; i < 2; i++) plant(e.clientX + i*30, e.clientY); });
 
+// ===== Contador =====
 function tick(){
   const s = Math.max(0, Math.floor((Date.now() - START)/1000));
   const v = [['días', Math.floor(s/86400)], ['horas', Math.floor(s/3600)%24], ['min', Math.floor(s/60)%60], ['seg', s%60]];
@@ -64,14 +80,16 @@ function tick(){
 }
 setInterval(tick, 1000); tick();
 
+// ===== Carta =====
 function typeLetter(){
   let i = 0; const el = $('typed');
   (function t(){ i += 3; el.textContent = CARTA.slice(0, i); if(i < CARTA.length) setTimeout(t, 30); })();
 }
 
+// ===== Abrir la sorpresa =====
 $('open').onclick = () => {
   $('intro').classList.add('hidden'); $('content').classList.remove('hidden');
-  $('music').play().catch(() => {});
+  ytWant = true; if(ytReady) ytPlayer.playVideo();          // empieza la música
   for(let i = 0; i < 14; i++) setTimeout(() => plant(Math.random()*cv.width), i*250);
   const io = new IntersectionObserver(es => es.forEach(e => {
     if(e.isIntersecting){ e.target.classList.add('show'); if(e.target.classList.contains('letter') && !$('typed').textContent) typeLetter(); }
