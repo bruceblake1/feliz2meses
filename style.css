@@ -37,5 +37,7 @@ figcaption{font-family:'Dancing Script',cursive;font-size:1.3rem;text-align:cent
 .scene::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff33,#ffe0ea88)}
 #bouquet{position:relative;display:block;width:100%;height:auto}
 .tag{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:'Dancing Script',cursive;font-size:1.7rem;color:#fff;text-shadow:0 2px 8px #0009}
+/* Mini reproductor de música (YouTube reemplaza el div por un iframe con el mismo id) */
+#yt{position:fixed;bottom:10px;left:10px;z-index:5;width:200px;height:113px;border:0;border-radius:10px;box-shadow:0 4px 14px #0004;background:#000}
 @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media(max-width:600px){.timeline article,.timeline article:nth-child(even){flex-direction:column}.timeline img{width:100%}}
