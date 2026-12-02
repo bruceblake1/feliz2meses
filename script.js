@@ -66,7 +66,7 @@ setInterval(tick, 1000); tick();
 
 function typeLetter(){
   let i = 0; const el = $('typed');
-  (function t(){ el.textContent = CARTA.slice(0, i++); if(i <= CARTA.length) setTimeout(t, 35); })();
+  (function t(){ i += 3; el.textContent = CARTA.slice(0, i); if(i < CARTA.length) setTimeout(t, 30); })();
 }
 
 $('open').onclick = () => {
