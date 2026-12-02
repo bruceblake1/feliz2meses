@@ -3,12 +3,13 @@ const START = new Date('2026-10-01T00:00:00'); // fecha en que empezaron (AAAA-M
 const FIRMA = 'Tu amor'; // pon tu nombre aquí
 const CARTA = `Mi vida, Meily:
 
-Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír.
-Eres hermosa por fuera, pero lo que más me enamora es cómo eres: tu ternura, tu risa, tu manera de amarme.
-Contigo soy feliz de una manera sencilla y tranquila. Cada cita, cada mensaje y cada llamada me hace sentir paz, todo es gracias a ti.
-Y te vuelvo a repetir que nunca dejaré de amarte y estaré a tu lado pase lo que pase, nada será más importante que amarte y hacerte feliz.
+Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír. Todo empezó con una foto tuya con lentes y con conversaciones que poco a poco dejaron de ser cortas, y hoy no me imagino un día sin escribirte, sin escucharte o sin pensar en ti. Sin darme cuenta te volviste mi persona favorita, mi hogar, y la razón por la que me río solo mirando el celular.
 
-Gracias por elegirme, mi amor. Quiero seguir sumando meses a tu lado.
+Eres hermosa por fuera, pero lo que más me enamora es cómo eres: tu ternura, tu risa, la forma en que me miras cuando crees que no me doy cuenta, tu manera de amarme con tanta paciencia. Contigo aprendí que el amor no tiene que ser ruidoso para ser inmenso; a veces es una cita sencilla, un mensaje a media tarde o una llamada que se alarga porque ninguno quiere colgar. Cada una de esas cosas me hace sentir paz, y todo es gracias a ti.
+
+Gracias por tu paciencia cuando no supe expresarme, por quedarte y por regalarme momentos que ya guardo como tesoros: tu primera foto, nuestro primer beso, nuestro primer mes y el día en que bautizamos a Ámbar. Si pudiera volver atrás, te elegiría de nuevo en cada una de esas ocasiones, sin dudarlo ni un segundo. Eres mi lugar favorito en el mundo, mi vida.
+
+Te vuelvo a repetir que nunca dejaré de amarte y estaré a tu lado pase lo que pase. Nada será más importante que amarte y hacerte feliz, y prometo cuidarte, escucharte y hacerte reír, también en los días difíciles. Gracias por elegirme, mi amor. Quiero seguir sumando meses a tu lado, hasta que perdamos la cuenta y solo nos queden ganas de seguir.
 
 Con todo mi cariño,
 ${FIRMA} 💗`;
