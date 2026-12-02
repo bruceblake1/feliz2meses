@@ -3,10 +3,10 @@ const START = new Date('2026-10-01T00:00:00'); // fecha en que empezaron (AAAA-M
 const FIRMA = 'Tu amor'; // pon tu nombre aquí
 const CARTA = `Mi vida, Meily:
 
-Hace 2 meses el ser tu novia cambió mis días, y desde entonces no he dejado de sonreír.
+Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír.
 Eres hermosa por fuera, pero lo que más me enamora es cómo eres: tu ternura, tu risa, tu manera de amarme.
-Contigo soy feliz de una manera sencilla y tranquila. Cada cita, cada mensaje y cada llamada me hace sentir paz , todo es gracias a ti.
-Y te vuelvo a repetir que nunca dejare de amarte y estare a tu lado pase lo que pase, nada sera mas importante que amarte y hacerte feliz.
+Contigo soy feliz de una manera sencilla y tranquila. Cada cita, cada mensaje y cada llamada me hace sentir paz, todo es gracias a ti.
+Y te vuelvo a repetir que nunca dejaré de amarte y estaré a tu lado pase lo que pase, nada será más importante que amarte y hacerte feliz.
 
 Gracias por elegirme, mi amor. Quiero seguir sumando meses a tu lado.
 
@@ -77,7 +77,64 @@ $('open').onclick = () => {
   }), { threshold: .25 });
   document.querySelectorAll('.block').forEach(b => io.observe(b));
 };
+
+// ===== Ramo de sakuras =====
+function sakura(g, x, y, r, rot){
+  if(r < 1) return;
+  g.save(); g.translate(x, y); g.rotate(rot);
+  for(let i = 0; i < 5; i++){
+    g.rotate(Math.PI*2/5);
+    const gr = g.createLinearGradient(0, 0, 0, -r);
+    gr.addColorStop(0, '#ff8fb1'); gr.addColorStop(1, '#ffe6ee');
+    g.fillStyle = gr; g.strokeStyle = '#f48fb1'; g.lineWidth = 1;
+    g.beginPath(); g.moveTo(0, 0);
+    g.bezierCurveTo(-r*.7, -r*.3, -r*.6, -r*1.1, -r*.12, -r);
+    g.lineTo(0, -r*.88); g.lineTo(r*.12, -r);   // muesca típica del pétalo de sakura
+    g.bezierCurveTo(r*.6, -r*1.1, r*.7, -r*.3, 0, 0);
+    g.fill(); g.stroke();
+  }
+  g.strokeStyle = g.fillStyle = '#d81b60';
+  for(let i = 0; i < 8; i++){
+    const a = i*Math.PI/4, px = Math.cos(a)*r*.3, py = Math.sin(a)*r*.3;
+    g.beginPath(); g.moveTo(0, 0); g.lineTo(px, py); g.stroke();
+    g.beginPath(); g.arc(px, py, r*.04 + .5, 0, 7); g.fill();
+  }
+  g.restore();
+}
+
+function bouquet(){
+  const g = $('bouquet').getContext('2d'), W = 360, H = 420, bx = W/2, by = 380;
+  const fl = [[180,70,34],[110,110,30],[250,110,30],[70,170,26],[290,170,26],
+              [150,150,32],[215,150,32],[180,215,28],[115,215,24],[245,215,24]]
+    .map(([x, y, r], i) => ({ x, y, r, rot: Math.random()*6, d: i*10 }));
+  let t = 0;
+  (function frame(){
+    g.clearRect(0, 0, W, H); t++;
+    g.strokeStyle = '#6b8f47'; g.lineWidth = 4; g.lineCap = 'round';
+    fl.forEach(f => {
+      const p = Math.min(Math.max((t - f.d)/30, 0), 1);
+      g.beginPath(); g.moveTo(bx, by); g.lineTo(bx + (f.x - bx)*p, by + (f.y - by)*p); g.stroke();
+    });
+    // papel de envolver
+    g.fillStyle = '#ffe0ea'; g.strokeStyle = '#f8bbd0'; g.lineWidth = 2;
+    g.beginPath(); g.moveTo(bx, 400); g.lineTo(90, 255); g.lineTo(270, 255); g.closePath(); g.fill(); g.stroke();
+    // lazo
+    g.fillStyle = '#e91e63';
+    g.beginPath(); g.moveTo(128, 312); g.lineTo(232, 312); g.lineTo(224, 326); g.lineTo(136, 326); g.fill();
+    g.beginPath(); g.ellipse(160, 319, 18, 9, -.4, 0, 7); g.ellipse(200, 319, 18, 9, .4, 0, 7); g.fill();
+    g.beginPath(); g.arc(bx, 319, 6, 0, 7); g.fill();
+    // flores
+    fl.forEach(f => {
+      const s = Math.min(Math.max((t - f.d - 20)/30, 0), 1);
+      sakura(g, f.x, f.y, f.r*s, f.rot + Math.sin(t/60 + f.d)*.05);
+    });
+    requestAnimationFrame(frame);
+  })();
+}
+
 $('surprise').onclick = () => {
   $('secret').classList.remove('hidden'); $('surprise').classList.add('hidden');
-  for(let i = 0; i < 40; i++) setTimeout(() => plant(Math.random()*cv.width), i*80);
+  bouquet();
+  $('secret').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  for(let i = 0; i < 30; i++) setTimeout(() => plant(Math.random()*cv.width), i*100);
 };
