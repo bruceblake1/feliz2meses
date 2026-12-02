@@ -1,7 +1,7 @@
 // ====== PERSONALIZA AQUÍ ======
 const START = new Date('2026-10-01T00:00:00'); // fecha en que empezaron (AAAA-MM-DDTHH:MM:SS)
 const FIRMA = 'Tu amor'; // pon tu nombre aquí
-const YT_ID = 'rtOvBOTyX00&list'; // ID del video de YouTube con la música
+const YT_ID = 'rtOvBOTyX00&'; // ID del video de YouTube con la música
 const CARTA = `Mi vida, Meily:
 
 Hace 2 meses estar contigo cambió mis días, y desde entonces no he dejado de sonreír. Con tan solo una foto tuya que recibí la primera vez me llenó de alegría, sentía que progresaba contigo, y yo la guardé como si fuera un tesoro sin saber todavía todo lo que significaría. Recuerdo cuando nuestras conversaciones eran cortas, cuando todavía no éramos nada y yo esperaba tus respuestas con una ilusión que no sabía explicar luego de que me dejaras en visto por un largo tiempo. Poco a poco esas palabras fueron alargándose, empezaron a fluir, y sin darme cuenta me volví alguien que revisa el celular esperando recibir tu respuesta. Hoy no me imagino un día sin escribirte, sin escucharte, sin pensar en ti al despertar y al dormir. Te volviste mi persona favorita, mi hogar, mi calma, y la razón por la que mis días ahora tienen color. Antes todo me parecía monótono, igual, repetido; contigo hasta lo más simple se siente nuevo, especial, como si el mundo hubiera decidido ser un poco más amable conmigo desde que llegaste.
